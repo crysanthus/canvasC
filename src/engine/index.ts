@@ -1,0 +1,12 @@
+export { CanvasMiddleware } from './engine';
+export * from './types';
+export * from './math';
+export * from './shapes';
+export * from './scene';
+export * from './wires';
+export * from './images';
+export * from './history';
+export * from './persistence';
+export * from './starterDocument';
+export * from './export';
+export * from './freehand';
